@@ -1,0 +1,88 @@
+file	word	start	end	dur	nsegs
+000.mp3	azione	9.73	10.55	0.83	1
+001.mp3	avventura	14.68	15.55	0.87	1
+002.mp3	giallo/poliziesco	20.47	23.26	2.79	2
+003.mp3	orrore	27.61	28.27	0.66	1
+004.mp3	la febbre	32.93	34.51	1.58	2
+005.mp3	il genere	38.74	39.91	1.17	1
+006.mp3	visto che	45.05	46.10	1.05	1
+007.mp3	l'ultimo	52.02	52.71	0.70	1
+008.mp3	un personaggio	58.16	59.75	1.58	1
+009.mp3	innanzitutto	64.59	65.84	1.25	1
+010.mp3	niente	70.97	71.56	0.59	1
+011.mp3	finalmente	76.60	77.41	0.81	1
+012.mp3	sembrava	82.75	83.51	0.76	1
+013.mp3	confuso	88.82	89.61	0.79	1
+014.mp3	in che senso?	95.02	96.59	1.57	1
+015.mp3	complicata	101.90	102.70	0.81	1
+016.mp3	macché	110.02	110.50	0.48	1
+017.mp3	mentre	115.74	116.30	0.56	1
+018.mp3	Strano	121.34	122.03	0.69	1
+019.mp3	La metà	127.17	128.41	1.24	2
+020.mp3	Comunque	134.17	134.85	0.69	1
+021.mp3	Era	139.99	140.37	0.38	1
+022.mp3	Innamorata	145.98	146.86	0.88	1
+023.mp3	Viveva	152.05	152.75	0.70	1
+024.mp3	Un assassino	158.82	160.68	1.86	2
+025.mp3	Stanco	166.99	167.62	0.63	1
+026.mp3	Ogni volta	173.03	174.38	1.34	1
+027.mp3	Felice	180.20	180.71	0.52	1
+028.mp3	Litigare	186.75	187.52	0.77	1
+029.mp3	Ricordi?	193.16	193.93	0.77	1
+030.mp3	Oddio !!!	198.74	199.39	0.65	1
+031.mp3	Bei tempi	204.25	205.45	1.20	1
+032.mp3	Quale?	210.52	211.07	0.55	1
+033.mp3	Dai…	215.96	216.43	0.47	1
+034.mp3	Conoscere	221.73	222.41	0.67	1
+035.mp3	Insomma	229.17	229.84	0.66	1
+036.mp3	Esagerato	234.97	235.95	0.98	1
+037.mp3	È riuscito	240.83	242.19	1.36	1
+038.mp3	Un mazzo di fiori	248.19	250.57	2.38	2
+039.mp3	Vabbè	255.37	255.73	0.36	1
+040.mp3	cattivo	260.40	261.00	0.60	1
+041.mp3	particolare	265.90	266.83	0.93	1
+042.mp3	scherzava	272.80	273.75	0.96	1
+043.mp3	chissà	279.40	279.91	0.51	1
+044.mp3	ho notato	286.28	287.69	1.41	2
+045.mp3	maglietta	292.25	292.92	0.67	1
+046.mp3	nervoso	298.06	298.90	0.84	1
+047.mp3	andare via	304.25	305.61	1.36	1
+048.mp3	continuare	310.54	311.49	0.96	1
+049.mp3	c'era	317.38	317.83	0.45	1
+050.mp3	deserta	323.86	324.65	0.80	1
+051.mp3	impaziente	330.30	331.44	1.13	1
+052.mp3	la copertina	336.52	338.18	1.66	1
+053.mp3	pensare	343.11	343.86	0.75	1
+054.mp3	non era un granché	349.36	351.32	1.96	1
+055.mp3	le recensioni	356.52	358.24	1.73	1
+056.mp3	la migliore	362.69	363.88	1.19	1
+057.mp3	la regia	368.52	369.70	1.18	1
+058.mp3	geniali	374.99	375.78	0.79	1
+059.mp3	divertente	381.15	382.12	0.97	1
+060.mp3	hai ragione	387.14	388.64	1.51	1
+061.mp3	io sbaglio	393.49	394.59	1.10	1
+062.mp3	siamo d' accordo	399.82	401.72	1.91	2
+063.mp3	il/ la regista	407.85	410.43	2.58	1
+064.mp3	premio	416.48	417.00	0.51	1
+065.mp3	la trama	421.10	422.26	1.16	2
+066.mp3	la Stampa	426.28	427.20	0.93	1
+067.mp3	titolo	432.16	432.64	0.48	1
+068.mp3	è legato	438.03	439.33	1.30	2
+069.mp3	apprezzare	444.13	445.16	1.02	1
+070.mp3	all' estero	450.17	454.84	4.67	3
+071.mp3	un movimento	460.52	461.11	0.59	1
+072.mp3	Guerra	465.34	466.29	0.94	1
+073.mp3	Conosciuto=noto	473.25	474.82	1.57	1
+074.mp3	Insieme a lui	481.69	482.50	0.81	1
+075.mp3	Nei confronti di	488.69	489.55	0.85	1
+076.mp3	Compositore	494.31	495.15	0.84	1
+077.mp3	Il mondo	503.38	504.44	1.06	1
+078.mp3	Malinconico	509.45	510.25	0.79	1
+079.mp3	Ammirare	516.41	517.97	1.56	1
+080.mp3	Il capolavoro	523.06	524.09	1.03	1
+081.mp3	Rappresenta	530.64	531.60	0.96	1
+082.mp3	L'interprete	536.92	538.30	1.38	1
+083.mp3	La risata	543.59	544.08	0.49	1
+084.mp3	Pregi #difetti	548.80	549.49	0.68	1
+085.mp3	Ha recitato	555.14	556.74	1.60	2
+086.mp3	Curiosità	561.40	562.17	0.77	1
